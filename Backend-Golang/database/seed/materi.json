@@ -1,0 +1,858 @@
+[
+ {
+  "kode": "1.1",
+  "bab": "01",
+  "babJudul": "Algoritma",
+  "babDeskripsi": "Mengenal langkah logis untuk menyelesaikan masalah dan mengolah data.",
+  "urutan": 1,
+  "judul": "Pengenalan Algoritma",
+  "ringkasan": "Susunan langkah-langkah untuk menyelesaikan suatu persoalan secara logis, efisien, dan terstruktur.",
+  "isi": "Algoritma adalah susunan langkah-langkah untuk menyelesaikan suatu persoalan secara logis, efisien, dan terstruktur. Artinya, setiap langkah disusun berurutan dan jelas sehingga menghasilkan solusi yang tepat untuk masalah tersebut.",
+  "poin": [
+   "Memiliki tujuan yang jelas.",
+   "Setiap langkah tidak ambigu (definiteness).",
+   "Memiliki awal dan akhir.",
+   "Dapat diselesaikan dalam sejumlah langkah (finiteness).",
+   "Setiap langkah dapat dikerjakan dan menghasilkan keluaran yang tepat (effectiveness)."
+  ],
+  "kelompokPoin": [],
+  "contoh": "Contoh: saat membuat teh, siapkan gelas, masukkan teh dan gula, tuangkan air hangat, aduk, lalu sajikan.",
+  "tugas": "Susun algoritma menghitung luas persegi panjang.",
+  "langkah": [
+   "Mulai",
+   "Masukkan panjang dan lebar",
+   "Hitung luas = panjang × lebar",
+   "Tampilkan luas",
+   "Selesai"
+  ],
+  "gambar": [
+   "/image/materi/01_algoritma-luas.png"
+  ],
+  "soal": [
+   {
+    "pertanyaan": "Algoritma adalah ...",
+    "opsi": [
+     "Kumpulan gambar",
+     "Urutan langkah logis untuk menyelesaikan masalah",
+     "Bahasa pemrograman tertentu",
+     "Perangkat keras"
+    ],
+    "jawaban": 1,
+    "penjelasan": "Algoritma merupakan langkah penyelesaian masalah."
+   },
+   {
+    "pertanyaan": "Data yang dimasukkan untuk menghitung luas persegi panjang adalah ...",
+    "opsi": [
+     "Luas",
+     "Hasil",
+     "Panjang dan lebar",
+     "Simbol"
+    ],
+    "jawaban": 2,
+    "penjelasan": "Panjang dan lebar merupakan input."
+   },
+   {
+    "pertanyaan": "Algoritma yang baik memiliki langkah ...",
+    "opsi": [
+     "Ambigu",
+     "Tidak terbatas",
+     "Jelas dan berhingga",
+     "Acak"
+    ],
+    "jawaban": 2,
+    "penjelasan": "Langkah harus jelas dan berakhir."
+   }
+  ]
+ },
+ {
+  "kode": "1.2",
+  "bab": "01",
+  "babJudul": "Algoritma",
+  "babDeskripsi": "Mengenal langkah logis untuk menyelesaikan masalah dan mengolah data.",
+  "urutan": 2,
+  "judul": "Percabangan",
+  "ringkasan": "Percabangan (conditional statement) menentukan keputusan berdasarkan kondisi tertentu.",
+  "isi": "Percabangan atau biasa disebut juga conditional statement adalah penentuan keputusan berdasarkan kondisi tertentu. Percabangan akan mampu membuat program berpikir dan menentukan tindakan sesuai dengan logika/kondisi yang kita berikan. Macam-macam percabangan adalah sebagai berikut.",
+  "poin": [
+   "If: satu blok pilihan saat kondisi benar.",
+   "If else: dua pilihan untuk kondisi benar dan salah.",
+   "If else if: lebih dari dua blok pilihan.",
+   "Nested if: percabangan di dalam percabangan.",
+   "Switch case: beberapa kondisi yang dipisahkan oleh case."
+  ],
+  "kelompokPoin": [],
+  "contoh": "Contoh: jika saldo cukup untuk membayar tiket, lanjutkan pembayaran; jika tidak, tampilkan pemberitahuan saldo tidak cukup.",
+  "tugas": "Susun algoritma untuk menentukan bilangan positif, negatif, atau nol.",
+  "langkah": [
+   "Masukkan bilangan n",
+   "Periksa apakah n > 0",
+   "Jika benar, tampilkan Positif",
+   "Jika tidak, periksa apakah n < 0",
+   "Jika benar tampilkan Negatif, selain itu Nol"
+  ],
+  "gambar": [
+   "/image/materi/02_percabangan-mie.png"
+  ],
+  "soal": [
+   {
+    "pertanyaan": "Percabangan digunakan untuk ...",
+    "opsi": [
+     "Mengulang instruksi",
+     "Memilih tindakan berdasarkan kondisi",
+     "Menyimpan kumpulan data",
+     "Mengurutkan angka"
+    ],
+    "jawaban": 1,
+    "penjelasan": "Percabangan adalah struktur keputusan."
+   },
+   {
+    "pertanyaan": "Pada aturan nilai ≥ 75, angka 75 termasuk ...",
+    "opsi": [
+     "Belum lulus",
+     "Lulus",
+     "Tidak diketahui",
+     "Error"
+    ],
+    "jawaban": 1,
+    "penjelasan": "Tanda ≥ berarti lebih besar atau sama dengan."
+   },
+   {
+    "pertanyaan": "Struktur percabangan yang menjalankan blok kode pertama jika kondisi bernilai benar (True), dan menjalankan blok kode kedua jika kondisi bernilai salah (False), disebut...",
+    "opsi": [
+     "Percabangan tunggal (if)",
+     "Percabangan dua kondisi (if-else)",
+     "Percabangan bersarang (nested if)",
+     "Perulangan bersyarat (while)"
+    ],
+    "jawaban": 1,
+    "penjelasan": "if-else menyediakan dua jalur eksekusi alternatif (satu untuk kondisi benar, satu lagi untuk kondisi salah)."
+   }
+  ]
+ },
+ {
+  "kode": "1.3",
+  "bab": "01",
+  "babJudul": "Algoritma",
+  "babDeskripsi": "Mengenal langkah logis untuk menyelesaikan masalah dan mengolah data.",
+  "urutan": 3,
+  "judul": "Perulangan",
+  "ringkasan": "Perulangan menjalankan perintah berulang kali sesuai kondisi yang ditentukan.",
+  "isi": "Perulangan merupakan salah satu fitur penting dalam pemrograman yang memungkinkan perintah dijalankan berulang kali sesuai kondisi yang ditentukan. Perulangan cocok untuk proses yang dilakukan berkali-kali, seperti menampilkan angka, menjumlahkan sekumpulan nilai, atau memeriksa elemen array. Bentuk yang umum adalah FOR, WHILE, dan DO-WHILE.",
+  "poin": [
+   "For loop digunakan ketika jumlah iterasi diketahui sebelumnya.",
+   "While loop digunakan ketika jumlah iterasi bergantung pada kondisi.",
+   "Do-while loop menjamin instruksi dijalankan setidaknya satu kali."
+  ],
+  "kelompokPoin": [],
+  "contoh": "Contoh: aplikasi mengirim pengingat setiap satu jam selama pengguna belum menandai tugas selesai.",
+  "tugas": "Susun langkah menjumlahkan angka 1 sampai 10 menggunakan perulangan.",
+  "langkah": [
+   "Tetapkan i = 1 dan total = 0",
+   "Periksa apakah i ≤ 10",
+   "Tambahkan i ke total",
+   "Naikkan i satu angka",
+   "Ulangi pemeriksaan hingga kondisi salah",
+   "Tampilkan total = 55"
+  ],
+  "gambar": [
+   "/image/materi/04_perulangan-code.png",
+   "/image/materi/05_perulangan-output.png"
+  ],
+  "soal": [
+   {
+    "pertanyaan": "Perulangan berarti ...",
+    "opsi": [
+     "Instruksi berurutan saja",
+     "Instruksi diulang",
+     "Instruksi dihapus",
+     "Instruksi diacak"
+    ],
+    "jawaban": 1,
+    "penjelasan": "Iteration adalah perulangan."
+   },
+   {
+    "pertanyaan": "Apa fungsi i=i+1?",
+    "opsi": [
+     "Mengurangi i",
+     "Menambah nilai penghitung",
+     "Menghapus data",
+     "Mengakhiri program langsung"
+    ],
+    "jawaban": 1,
+    "penjelasan": "Nilai penghitung bergerak menuju batas."
+   },
+   {
+    "pertanyaan": "Jika kondisi selalu benar dan tidak ada perubahan, dapat terjadi ...",
+    "opsi": [
+     "Perulangan tak berujung",
+     "Sorting otomatis",
+     "Program pasti selesai",
+     "Array kosong"
+    ],
+    "jawaban": 0,
+    "penjelasan": "Kondisi tidak pernah menjadi salah."
+   }
+  ]
+ },
+ {
+  "kode": "1.4",
+  "bab": "01",
+  "babJudul": "Algoritma",
+  "babDeskripsi": "Mengenal langkah logis untuk menyelesaikan masalah dan mengolah data.",
+  "urutan": 4,
+  "judul": "Array",
+  "ringkasan": "Array menyimpan banyak nilai dalam satu variabel. Setiap elemen diakses melalui indeks.",
+  "isi": "Array digunakan untuk menyimpan banyak nilai dalam satu variabel, sehingga kita tidak perlu membuat variabel terpisah untuk setiap nilai. Elemen diakses melalui indeks. Pada banyak bahasa pemrograman, indeks dimulai dari 0. Aturan detail dapat berbeda menurut bahasa yang digunakan.",
+  "poin": [
+   "Menyimpan kumpulan elemen.",
+   "Elemen diakses menggunakan indeks.",
+   "Pada banyak bahasa pemrograman, indeks dimulai dari 0.",
+   "Indeks harus berada dalam rentang yang valid."
+  ],
+  "kelompokPoin": [],
+  "contoh": "Contoh: daftar nilai lima mata pelajaran disimpan dalam satu array agar dapat dihitung rata-ratanya.",
+  "tugas": "Hitung jumlah seluruh elemen array [4,7,2,9].",
+  "langkah": [
+   "Mulai total = 0 dan i = 0",
+   "Periksa apakah i < 4",
+   "Tambahkan data[i] ke total",
+   "Naikkan i satu angka",
+   "Ulangi hingga semua elemen diperiksa",
+   "Tampilkan total = 22"
+  ],
+  "gambar": [
+   "/image/materi/07_array-syntax.png",
+   "/image/materi/08_array-indeks.png"
+  ],
+  "soal": [
+   {
+    "pertanyaan": "Array digunakan untuk ...",
+    "opsi": [
+     "Menyimpan kumpulan elemen",
+     "Menggambar diagram",
+     "Menghentikan program",
+     "Mengubah sistem operasi"
+    ],
+    "jawaban": 0,
+    "penjelasan": "Array mengelompokkan sejumlah data."
+   },
+   {
+    "pertanyaan": "Pada [10,20,30], indeks 1 berisi ...",
+    "opsi": [
+     "10",
+     "20",
+     "30",
+     "1"
+    ],
+    "jawaban": 1,
+    "penjelasan": "Indeks dimulai dari 0 pada contoh ini."
+   },
+   {
+    "pertanyaan": "Struktur yang umum digunakan untuk membaca semua elemen array adalah ...",
+    "opsi": [
+     "Perulangan",
+     "Terminator",
+     "Judul",
+     "Komentar"
+    ],
+    "jawaban": 0,
+    "penjelasan": "Loop dapat mengakses elemen satu per satu."
+   }
+  ]
+ },
+ {
+  "kode": "1.5",
+  "bab": "01",
+  "babJudul": "Algoritma",
+  "babDeskripsi": "Mengenal langkah logis untuk menyelesaikan masalah dan mengolah data.",
+  "urutan": 5,
+  "judul": "Searching",
+  "ringkasan": "Teknik untuk menemukan elemen tertentu dalam sebuah koleksi data.",
+  "isi": "Pencarian adalah teknik untuk menemukan elemen tertentu dalam sebuah koleksi data. Dalam pemrograman, ada dua metode umum untuk pencarian data: ",
+  "poin": [
+   "Sequential Search (disebut juga Linear Search) adalah algoritma pencarian yang memeriksa satu per satu elemen dari awal hingga akhir kumpulan data (array). Metode ini cocok digunakan untuk data yang tidak terurut.",
+   "Binary Search adalah metode pencarian yang memerlukan data dalam keadaan terurut. Binary Search bekerja dengan membagi dua bagian data yang terurut secara berulang hingga elemen yang dicari ditemukan."
+  ],
+  "kelompokPoin": [],
+  "contoh": "Contoh: mencari nama teman pada daftar kontak yang sudah diurutkan menggunakan Binary Search dengan memeriksa elemen tengah.",
+  "tugas": "Gunakan Sequential Search (Linear Search) untuk mencari 8 pada [3,8,2,6].",
+  "langkah": [
+   "Mulai dari indeks 0",
+   "Periksa nilai 3 terhadap target 8",
+   "Lanjutkan ke indeks 1",
+   "Periksa nilai 8 terhadap target",
+   "Nyatakan target ditemukan pada indeks 1"
+  ],
+  "gambar": [
+   "/image/materi/09_search-sequential.png",
+   "/image/materi/10_search-binary.png"
+  ],
+  "soal": [
+   {
+    "pertanyaan": "Sequential Search memeriksa data ...",
+    "opsi": [
+     "Satu per satu",
+     "Hanya dari tengah",
+     "Secara acak",
+     "Setelah dihapus"
+    ],
+    "jawaban": 0,
+    "penjelasan": "Sequential Search memeriksa elemen berurutan."
+   },
+   {
+    "pertanyaan": "Binary Search membutuhkan data ...",
+    "opsi": [
+     "Terurut",
+     "Kosong",
+     "Selalu ganjil",
+     "Berupa teks"
+    ],
+    "jawaban": 0,
+    "penjelasan": "Binary Search mengandalkan data terurut."
+   },
+   {
+    "pertanyaan": "Jika semua elemen sudah diperiksa dan target tidak ada ...",
+    "opsi": [
+     "Target dinyatakan tidak ditemukan",
+     "Target pasti ditemukan",
+     "Data otomatis berubah",
+     "Pencarian harus terus berjalan"
+    ],
+    "jawaban": 0,
+    "penjelasan": "Pencarian berakhir setelah seluruh elemen diperiksa."
+   }
+  ]
+ },
+ {
+  "kode": "1.6",
+  "bab": "01",
+  "babJudul": "Algoritma",
+  "babDeskripsi": "Mengenal langkah logis untuk menyelesaikan masalah dan mengolah data.",
+  "urutan": 6,
+  "judul": "Sorting",
+  "ringkasan": "Proses mengurutkan data berdasarkan aturan tertentu.",
+  "isi": "Sorting adalah proses mengurutkan data berdasarkan aturan tertentu. Ascending berarti dari kecil ke besar, sedangkan descending berarti dari besar ke kecil. Bubble Sort adalah metode dasar yang membandingkan elemen bersebelahan dan menukarnya jika urutannya salah.",
+  "poin": [],
+  "kelompokPoin": [
+   {
+    "title": "Cara / Arah Pengurutan:",
+    "items": [
+     "Ascending mengurutkan data dari nilai terkecil ke terbesar atau abjad A ke Z.",
+     "Descending mengurutkan data dari nilai terbesar ke terkecil atau abjad Z ke A."
+    ]
+   },
+   {
+    "title": "Jenis-Jenis Algoritma Sorting:",
+    "items": [
+     "Bubble Sort membandingkan elemen berpasangan dan menukarnya jika diperlukan hingga urut.",
+     "Selection Sort menyeleksi data dari bagian yang belum terurut lalu memasukkannya ke bagian yang sudah terurut.",
+     "Insertion Sort mengurutkan dua elemen pertama, lalu memeriksa elemen berikutnya satu per satu dan menyisipkannya ke posisi yang tepat.",
+     "Quick Sort memilih elemen pivot, lalu membagi elemen yang lebih kecil ke kiri dan yang lebih besar ke kanan pivot."
+    ]
+   }
+  ],
+  "contoh": "Contoh: aplikasi perpustakaan mengurutkan daftar judul buku berdasarkan abjad agar lebih mudah dicari.",
+  "tugas": "Urutkan [9,3,6,1] secara ascending menggunakan ide Bubble Sort.",
+  "langkah": [
+   "Bandingkan 9 dan 3, lalu tukar",
+   "Bandingkan 9 dan 6, lalu tukar",
+   "Bandingkan 9 dan 1, lalu tukar",
+   "Ulangi perbandingan pada bagian yang belum urut",
+   "Hasil akhir [1,3,6,9]"
+  ],
+  "gambar": [
+   "/image/materi/11_sorting-asc-desc.png",
+   "/image/materi/22_sorting-before-after.png"
+  ],
+  "soal": [
+   {
+    "pertanyaan": "Sorting adalah ...",
+    "opsi": [
+     "Mencari data",
+     "Mengurutkan data",
+     "Menghapus data",
+     "Memasukkan data"
+    ],
+    "jawaban": 1,
+    "penjelasan": "Sorting menyusun data."
+   },
+   {
+    "pertanyaan": "Ascending berarti ...",
+    "opsi": [
+     "Besar ke kecil",
+     "Kecil ke besar",
+     "Acak",
+     "Sama semua"
+    ],
+    "jawaban": 1,
+    "penjelasan": "Ascending dari nilai kecil ke besar."
+   },
+   {
+    "pertanyaan": "Bubble Sort membandingkan ...",
+    "opsi": [
+     "Elemen bersebelahan",
+     "Hanya elemen pertama",
+     "Semua elemen sekaligus",
+     "Hanya elemen terakhir"
+    ],
+    "jawaban": 0,
+    "penjelasan": "Bubble Sort membandingkan pasangan berdekatan."
+   }
+  ]
+ },
+ {
+  "kode": "2.1",
+  "bab": "02",
+  "babJudul": "Flowchart",
+  "babDeskripsi": "Mengubah langkah algoritma menjadi diagram alir yang mudah dipahami.",
+  "urutan": 1,
+  "judul": "Konsep Flowchart",
+  "ringkasan": "Representasi visual langkah-langkah algoritma menggunakan simbol yang dihubungkan garis panah.",
+  "isi": "Flowchart atau diagram alir adalah representasi visual langkah-langkah algoritma menggunakan simbol yang dihubungkan oleh garis panah. Flowchart membantu pembaca memahami urutan proses, keputusan, dan pengulangan sebelum program dibuat.",
+  "poin": [
+   "Memudahkan pemahaman alur.",
+   "Membantu menemukan bagian yang belum jelas.",
+   "Mempermudah komunikasi ide program."
+  ],
+  "kelompokPoin": [],
+  "contoh": "Contoh: alur pendaftaran akun dimulai dari membuka formulir, mengisi data, memvalidasi data, lalu menampilkan status pendaftaran.",
+  "tugas": "Susun flowchart untuk menghitung keliling persegi.",
+  "langkah": [
+   "Mulai",
+   "Masukkan sisi",
+   "Hitung keliling = 4 × sisi",
+   "Tampilkan keliling",
+   "Selesai"
+  ],
+  "gambar": [
+   "/image/materi/12_flowchart-konsep-luas.png"
+  ],
+  "soal": [
+   {
+    "pertanyaan": "Flowchart adalah ...",
+    "opsi": [
+     "Bahasa mesin",
+     "Diagram alur proses",
+     "Database",
+     "Perangkat keras"
+    ],
+    "jawaban": 1,
+    "penjelasan": "Flowchart memvisualisasikan algoritma."
+   },
+   {
+    "pertanyaan": "Arah proses ditunjukkan oleh ...",
+    "opsi": [
+     "Panah",
+     "Judul",
+     "Warna",
+     "Ukuran"
+    ],
+    "jawaban": 0,
+    "penjelasan": "Panah menunjukkan arah alur."
+   },
+   {
+    "pertanyaan": "Flowchart membantu ...",
+    "opsi": [
+     "Memahami alur",
+     "Menghapus algoritma",
+     "Mengganti komputer",
+     "Menentukan merek"
+    ],
+    "jawaban": 0,
+    "penjelasan": "Diagram membuat alur lebih mudah dipahami."
+   }
+  ]
+ },
+ {
+  "kode": "2.2",
+  "bab": "02",
+  "babJudul": "Flowchart",
+  "babDeskripsi": "Mengubah langkah algoritma menjadi diagram alir yang mudah dipahami.",
+  "urutan": 2,
+  "judul": "Simbol-Simbol Flowchart",
+  "ringkasan": "Setiap simbol flowchart memiliki arti khusus.",
+  "isi": "Setiap simbol flowchart memiliki arti khusus. Simbol yang konsisten membuat diagram lebih mudah dibaca. Tabel pada gambar juga memuat simbol lain, seperti document dan connector, yang jarang dipakai pada flowchart dasar. Di materi ini cukup kenali lima simbol utama di atas.",
+  "poin": [
+   "Terminator (oval): mulai atau selesai.",
+   "Process (persegi panjang): proses/perhitungan.",
+   "Input/Output (jajar genjang): masukan atau keluaran.",
+   "Decision (belah ketupat): pemeriksaan kondisi.",
+   "Flowline (panah): arah alur."
+  ],
+  "kelompokPoin": [],
+  "contoh": "Contoh: pada aplikasi pemesanan, simbol input digunakan untuk memasukkan alamat, process untuk menyimpan pesanan, dan output untuk menampilkan nomor pesanan.",
+  "tugas": "Susun alur flowchart sederhana berikut. Setiap langkah ditulis bersama simbol yang dipakainya.",
+  "langkah": [
+   "Mulai — oval/terminator",
+   "Input angka — jajar genjang",
+   "Hitung total — persegi panjang",
+   "Periksa kondisi — belah ketupat",
+   "Selesai — oval/terminator"
+  ],
+  "gambar": [
+   "/image/materi/13_tabel-simbol-flowchart.png",
+   "/image/materi/14_flowchart-simbol-kelulusan.png"
+  ],
+  "soal": [
+   {
+    "pertanyaan": "Terminator berbentuk ...",
+    "opsi": [
+     "Oval",
+     "Belah ketupat",
+     "Persegi panjang",
+     "Jajar genjang"
+    ],
+    "jawaban": 0,
+    "penjelasan": "Terminator berbentuk oval/kapsul."
+   },
+   {
+    "pertanyaan": "Process berbentuk ...",
+    "opsi": [
+     "Oval",
+     "Persegi panjang",
+     "Belah ketupat",
+     "Panah"
+    ],
+    "jawaban": 1,
+    "penjelasan": "Persegi panjang menunjukkan proses."
+   },
+   {
+    "pertanyaan": "Input/output berbentuk ...",
+    "opsi": [
+     "Lingkaran",
+     "Belah ketupat",
+     "Jajar genjang",
+     "Persegi panjang"
+    ],
+    "jawaban": 2,
+    "penjelasan": "Jajar genjang menunjukkan input/output."
+   }
+  ]
+ },
+ {
+  "kode": "2.3",
+  "bab": "02",
+  "babJudul": "Flowchart",
+  "babDeskripsi": "Mengubah langkah algoritma menjadi diagram alir yang mudah dipahami.",
+  "urutan": 3,
+  "judul": "Flowchart Percabangan",
+  "ringkasan": "Menggunakan decision untuk memeriksa kondisi dan mengarahkan alur ke jalur berbeda.",
+  "isi": "Flowchart percabangan menggunakan decision untuk memeriksa kondisi. Setiap hasil, misalnya YA atau TIDAK, mengarahkan proses ke jalur yang berbeda. Sebagai contoh, flowchart pada gambar memeriksa bilangan genap atau ganjil: jika sisa bagi n dengan 2 sama dengan 0, tampilkan Genap; jika tidak, tampilkan Ganjil.",
+  "poin": [
+   "Decision diletakkan setelah data tersedia.",
+   "Beri label pada cabang, misalnya Ya atau Tidak.",
+   "Pastikan semua cabang memiliki kelanjutan."
+  ],
+  "kelompokPoin": [],
+  "contoh": "Contoh: menentukan apakah pengguna mendapatkan potongan ongkir berdasarkan total belanja minimum.",
+  "tugas": "Buat flowchart menentukan kelayakan usia minimal 17 tahun.",
+  "langkah": [
+   "Mulai",
+   "Input usia",
+   "Periksa apakah usia ≥ 17",
+   "Jika Ya, tampilkan Boleh",
+   "Jika Tidak, tampilkan Belum boleh",
+   "Selesai"
+  ],
+  "gambar": [
+   "/image/materi/15_flowchart-mod2.png"
+  ],
+  "soal": [
+   {
+    "pertanyaan": "Decision berbentuk ...",
+    "opsi": [
+     "Oval",
+     "Jajar genjang",
+     "Belah ketupat",
+     "Persegi panjang"
+    ],
+    "jawaban": 2,
+    "penjelasan": "Belah ketupat menunjukkan keputusan."
+   },
+   {
+    "pertanyaan": "Cabang sebaiknya diberi label ...",
+    "opsi": [
+     "Ya/Tidak",
+     "Nama pembuat",
+     "Warna saja",
+     "Nomor halaman"
+    ],
+    "jawaban": 0,
+    "penjelasan": "Label menunjukkan hasil kondisi."
+   },
+   {
+    "pertanyaan": "Bilangan genap memiliki ...",
+    "opsi": [
+     "Sisa bagi 2 sama dengan 0",
+     "Nilai selalu positif",
+     "Nilai lebih dari 100",
+     "Indeks 0"
+    ],
+    "jawaban": 0,
+    "penjelasan": "Bilangan genap habis dibagi dua."
+   }
+  ]
+ },
+ {
+  "kode": "2.4",
+  "bab": "02",
+  "babJudul": "Flowchart",
+  "babDeskripsi": "Mengubah langkah algoritma menjadi diagram alir yang mudah dipahami.",
+  "urutan": 4,
+  "judul": "Flowchart Perulangan",
+  "ringkasan": "Menunjukkan proses yang kembali ke langkah sebelumnya sampai kondisi berhenti terpenuhi.",
+  "isi": "Flowchart perulangan menunjukkan proses yang kembali ke langkah sebelumnya. Decision memeriksa apakah proses masih perlu diulang. Jika kondisi benar, proses dilakukan dan alur kembali, jika salah alur keluar.",
+  "poin": [
+   "Tentukan nilai awal.",
+   "Periksa kondisi.",
+   "Jalankan proses dan perbarui variabel.",
+   "Pastikan kondisi dapat menjadi salah."
+  ],
+  "kelompokPoin": [],
+  "contoh": "Contoh: mesin tiket mengulangi proses pencetakan selama masih ada tiket yang harus dicetak.",
+  "tugas": "Buat flowchart menampilkan bilangan genap 2 sampai 10.",
+  "langkah": [
+   "Mulai dan tetapkan i = 2",
+   "Periksa apakah i ≤ 10",
+   "Jika Ya, tampilkan i",
+   "Perbarui i = i + 2",
+   "Kembali periksa kondisi",
+   "Jika Tidak, selesai"
+  ],
+  "gambar": [
+   "/image/materi/17_flowchart-perulangan-1-5.png"
+  ],
+  "soal": [
+   {
+    "pertanyaan": "Ciri flowchart perulangan adalah ...",
+    "opsi": [
+     "Ada panah kembali",
+     "Tidak ada arah",
+     "Hanya oval",
+     "Tidak ada kondisi"
+    ],
+    "jawaban": 0,
+    "penjelasan": "Panah kembali menunjukkan pengulangan."
+   },
+   {
+    "pertanyaan": "Penghitung diperbarui agar ...",
+    "opsi": [
+     "Kondisi dapat berubah",
+     "Data hilang",
+     "Simbol berubah",
+     "Program tidak punya input"
+    ],
+    "jawaban": 0,
+    "penjelasan": "Perubahan nilai membantu loop berhenti."
+   },
+   {
+    "pertanyaan": "Pada flowchart perulangan, simbol decision digunakan untuk ...",
+    "opsi": [
+     "Memeriksa apakah proses masih perlu diulang",
+     "Menyimpan hasil perhitungan",
+     "Menampilkan hasil akhir",
+     "Menandai awal program"
+    ],
+    "jawaban": 0,
+    "penjelasan": "Decision memeriksa kondisi: jika Ya, proses diulang; jika Tidak, alur keluar dari perulangan."
+   }
+  ]
+ },
+ {
+  "kode": "2.5",
+  "bab": "02",
+  "babJudul": "Flowchart",
+  "babDeskripsi": "Mengubah langkah algoritma menjadi diagram alir yang mudah dipahami.",
+  "urutan": 5,
+  "judul": "Flowchart Array",
+  "ringkasan": "Menggambarkan pengisian, pembacaan, atau pengolahan elemen array.",
+  "isi": "Flowchart array menggambarkan pengisian, pembacaan, atau pengolahan elemen array. Perulangan sering digunakan untuk mengakses setiap elemen berdasarkan indeks.",
+  "poin": [
+   "Tentukan array dan indeks.",
+   "Periksa batas indeks.",
+   "Proses elemen yang ditunjuk.",
+   "Naikkan indeks."
+  ],
+  "kelompokPoin": [],
+  "contoh": "Contoh: sistem mencatat jumlah kehadiran beberapa siswa dalam satu kelas dengan membaca setiap elemen data.",
+  "tugas": "Buat flowchart mencari nilai terbesar dari lima elemen array.",
+  "langkah": [
+   "Input lima nilai ke dalam array",
+   "Tetapkan max = data[0] dan i = 1",
+   "Periksa apakah i < 5",
+   "Jika data[i] > max, perbarui max",
+   "Naikkan i dan ulangi pemeriksaan",
+   "Tampilkan max"
+  ],
+  "gambar": [
+   "/image/materi/19_flowchart-array-sum.png",
+   "/image/materi/20_flowchart-array-indeks.png"
+  ],
+  "soal": [
+   {
+    "pertanyaan": "Indeks menunjukkan ...",
+    "opsi": [
+     "Posisi elemen",
+     "Warna data",
+     "Nama program",
+     "Arah panah"
+    ],
+    "jawaban": 0,
+    "penjelasan": "Indeks menunjukkan posisi."
+   },
+   {
+    "pertanyaan": "Jika indeks dimulai dari 0, indeks terakhir pada array berisi 5 elemen adalah ...",
+    "opsi": [
+     "4",
+     "5",
+     "0",
+     "6"
+    ],
+    "jawaban": 0,
+    "penjelasan": "Indeks dimulai dari 0, sehingga array berisi 5 elemen memiliki indeks 0 sampai 4."
+   },
+   {
+    "pertanyaan": "Sebelum akses elemen perlu memeriksa ...",
+    "opsi": [
+     "Batas indeks",
+     "Warna layar",
+     "Nama akun",
+     "Ukuran font"
+    ],
+    "jawaban": 0,
+    "penjelasan": "Indeks harus valid."
+   }
+  ]
+ },
+ {
+  "kode": "2.6",
+  "bab": "02",
+  "babJudul": "Flowchart",
+  "babDeskripsi": "Mengubah langkah algoritma menjadi diagram alir yang mudah dipahami.",
+  "urutan": 6,
+  "judul": "Flowchart Searching",
+  "ringkasan": "Menggambarkan pemeriksaan elemen sampai target ditemukan atau data habis.",
+  "isi": "Flowchart searching menggambarkan pemeriksaan elemen sampai target ditemukan atau data habis.",
+  "poin": [
+   "Searching memiliki target yang ingin ditemukan.",
+   "Sequential Search (Linear Search) memeriksa elemen satu per satu.",
+   "Binary Search memerlukan data dalam keadaan terurut dan membagi ruang pencarian menjadi dua bagian secara berulang.",
+   "Alur berakhir ketika target ditemukan atau seluruh data sudah diperiksa."
+  ],
+  "kelompokPoin": [],
+  "contoh": "Contoh: alur Binary Search mencari nomor anggota pada daftar nomor yang telah diurutkan.",
+  "tugas": "Susun alur Sequential Search (Linear Search) untuk menemukan target pada kumpulan data.",
+  "langkah": [
+   "Mulai dan tentukan data serta target",
+   "Tetapkan i = 0",
+   "Periksa apakah i masih dalam batas data",
+   "Bandingkan data[i] dengan target",
+   "Jika cocok, tampilkan Ditemukan",
+   "Jika tidak cocok, naikkan i dan ulangi",
+   "Jika data habis, tampilkan Tidak ditemukan"
+  ],
+  "gambar": [
+   "/image/materi/21_flowchart-searching-all.png"
+  ],
+  "soal": [
+   {
+    "pertanyaan": "Metode pencarian yang memeriksa data satu per satu disebut ...",
+    "opsi": [
+     "Binary Search",
+     "Sequential Search",
+     "Bubble Sort",
+     "Quick Sort"
+    ],
+    "jawaban": 1,
+    "penjelasan": "Sequential Search memeriksa elemen satu per satu."
+   },
+   {
+    "pertanyaan": "Apa syarat utama agar Binary Search dapat digunakan?",
+    "opsi": [
+     "Data harus terurut",
+     "Data harus berjumlah genap",
+     "Data tidak boleh memiliki angka sama",
+     "Data harus berupa huruf"
+    ],
+    "jawaban": 0,
+    "penjelasan": "Binary Search bekerja dengan membagi ruang pencarian pada data terurut."
+   },
+   {
+    "pertanyaan": "Metode untuk data terurut yang membagi ruang pencarian menjadi dua adalah ...",
+    "opsi": [
+     "Sequential Search",
+     "Binary Search",
+     "Bubble Sort",
+     "Insertion Sort"
+    ],
+    "jawaban": 1,
+    "penjelasan": "Binary Search membagi ruang pencarian menjadi dua bagian."
+   }
+  ]
+ },
+ {
+  "kode": "2.7",
+  "bab": "02",
+  "babJudul": "Flowchart",
+  "babDeskripsi": "Mengubah langkah algoritma menjadi diagram alir yang mudah dipahami.",
+  "urutan": 7,
+  "judul": "Flowchart Sorting",
+  "ringkasan": "Menggambarkan perbandingan dan pertukaran elemen berulang hingga data terurut.",
+  "isi": "Flowchart sorting menggambarkan perbandingan dan pertukaran elemen secara berulang hingga data terurut.",
+  "poin": [
+   "Ascending: Pengurutan dari nilai terkecil ke terbesar atau dari abjad A ke Z.",
+   "Descending: Pengurutan dari nilai terbesar ke terkecil atau dari abjad Z ke A.",
+   "Bubble Sort adalah salah satu contoh algoritma sorting yang sering digambarkan dalam flowchart."
+  ],
+  "kelompokPoin": [],
+  "contoh": "Contoh: sistem mengurutkan daftar prioritas tugas dari tingkat paling penting ke yang kurang penting.",
+  "tugas": "Susun alur umum pengurutan data secara ascending.",
+  "langkah": [
+   "Mulai dan siapkan kumpulan data",
+   "Bandingkan elemen yang berdekatan",
+   "Periksa apakah urutannya salah",
+   "Jika salah, tukar posisi elemen",
+   "Ulangi sampai seluruh data terurut",
+   "Selesai"
+  ],
+  "gambar": [
+   "/image/materi/23_flowchart-bubble-sort.png",
+   "/image/materi/22_sorting-before-after.png"
+  ],
+  "soal": [
+   {
+    "pertanyaan": "Metode sorting yang membandingkan elemen bersebelahan disebut ...",
+    "opsi": [
+     "Selection Sort",
+     "Insertion Sort",
+     "Bubble Sort",
+     "Binary Search"
+    ],
+    "jawaban": 2,
+    "penjelasan": "Bubble Sort membandingkan elemen yang bersebelahan."
+   },
+   {
+    "pertanyaan": "Selection Sort memilih ... pada setiap putaran ascending.",
+    "opsi": [
+     "Nilai terbesar",
+     "Nilai terkecil",
+     "Nilai tengah",
+     "Nilai pertama secara acak"
+    ],
+    "jawaban": 1,
+    "penjelasan": "Pada ascending, Selection Sort memilih nilai terkecil dari bagian yang belum terurut."
+   },
+   {
+    "pertanyaan": "Data [4, 2, 3] setelah diurutkan ascending menjadi ...",
+    "opsi": [
+     "[4, 3, 2]",
+     "[2, 3, 4]",
+     "[3, 2, 4]",
+     "[2, 4, 3]"
+    ],
+    "jawaban": 1,
+    "penjelasan": "Ascending menyusun data dari nilai terkecil ke terbesar."
+   }
+  ]
+ }
+]

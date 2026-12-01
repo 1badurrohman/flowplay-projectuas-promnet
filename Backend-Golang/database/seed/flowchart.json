@@ -1,0 +1,645 @@
+[
+ {
+  "kategori": "percabangan",
+  "kategoriJudul": "Percabangan",
+  "kategoriSubjudul": "Pilih alur berdasarkan kondisi",
+  "judul": "Menentukan kelulusan",
+  "tingkat": "Easy",
+  "langkah": [
+   {
+    "text": "Mulai",
+    "shape": "terminator"
+   },
+   {
+    "text": "Input nilai",
+    "shape": "data"
+   },
+   {
+    "text": "Apakah nilai ≥ 75?",
+    "shape": "decision"
+   },
+   {
+    "text": "Jika Ya, tampilkan Lulus",
+    "shape": "data"
+   },
+   {
+    "text": "Jika Tidak, tampilkan Belum Lulus",
+    "shape": "data"
+   },
+   {
+    "text": "Selesai",
+    "shape": "terminator"
+   }
+  ]
+ },
+ {
+  "kategori": "percabangan",
+  "kategoriJudul": "Percabangan",
+  "kategoriSubjudul": "Pilih alur berdasarkan kondisi",
+  "judul": "Menghitung total bayar dengan ongkir",
+  "tingkat": "Medium",
+  "langkah": [
+   {
+    "text": "Mulai",
+    "shape": "terminator"
+   },
+   {
+    "text": "Input harga barang dan jarak pengiriman",
+    "shape": "data"
+   },
+   {
+    "text": "Apakah jarak ≤ 5 km?",
+    "shape": "decision"
+   },
+   {
+    "text": "Jika Ya, ongkir = Rp5.000",
+    "shape": "process"
+   },
+   {
+    "text": "Jika Tidak, ongkir = Rp10.000",
+    "shape": "process"
+   },
+   {
+    "text": "Hitung total bayar = harga barang + ongkir",
+    "shape": "process"
+   },
+   {
+    "text": "Tampilkan total bayar",
+    "shape": "data"
+   },
+   {
+    "text": "Selesai",
+    "shape": "terminator"
+   }
+  ]
+ },
+ {
+  "kategori": "percabangan",
+  "kategoriJudul": "Percabangan",
+  "kategoriSubjudul": "Pilih alur berdasarkan kondisi",
+  "judul": "Menghitung diskon belanja bertingkat",
+  "tingkat": "Hard",
+  "langkah": [
+   {
+    "text": "Mulai",
+    "shape": "terminator"
+   },
+   {
+    "text": "Input total belanja",
+    "shape": "data"
+   },
+   {
+    "text": "Apakah total ≥ Rp200.000?",
+    "shape": "decision"
+   },
+   {
+    "text": "Jika Ya, diskon = 20%",
+    "shape": "process"
+   },
+   {
+    "text": "Jika Tidak, apakah total ≥ Rp100.000?",
+    "shape": "decision"
+   },
+   {
+    "text": "Jika Ya, diskon = 10%",
+    "shape": "process"
+   },
+   {
+    "text": "Jika Tidak, diskon = 0%",
+    "shape": "process"
+   },
+   {
+    "text": "Hitung potongan = total × diskon",
+    "shape": "process"
+   },
+   {
+    "text": "Hitung total bayar = total - potongan",
+    "shape": "process"
+   },
+   {
+    "text": "Tampilkan total bayar",
+    "shape": "data"
+   },
+   {
+    "text": "Selesai",
+    "shape": "terminator"
+   }
+  ]
+ },
+ {
+  "kategori": "perulangan",
+  "kategoriJudul": "Perulangan",
+  "kategoriSubjudul": "Ulangi proses sampai kondisi terpenuhi",
+  "judul": "Mengisi 4 botol air",
+  "tingkat": "Easy",
+  "langkah": [
+   {
+    "text": "Mulai",
+    "shape": "terminator"
+   },
+   {
+    "text": "Tetapkan jumlah = 0",
+    "shape": "process"
+   },
+   {
+    "text": "Apakah jumlah < 4?",
+    "shape": "decision"
+   },
+   {
+    "text": "Isi satu botol air",
+    "shape": "process"
+   },
+   {
+    "text": "Tambah jumlah = jumlah + 1, lalu kembali ke pemeriksaan",
+    "shape": "process"
+   },
+   {
+    "text": "Selesai",
+    "shape": "terminator"
+   }
+  ]
+ },
+ {
+  "kategori": "perulangan",
+  "kategoriJudul": "Perulangan",
+  "kategoriSubjudul": "Ulangi proses sampai kondisi terpenuhi",
+  "judul": "Menghitung angka 1 sampai 5",
+  "tingkat": "Medium",
+  "langkah": [
+   {
+    "text": "Mulai",
+    "shape": "terminator"
+   },
+   {
+    "text": "Tetapkan i = 1",
+    "shape": "process"
+   },
+   {
+    "text": "Apakah i ≤ 5?",
+    "shape": "decision"
+   },
+   {
+    "text": "Tampilkan nilai i",
+    "shape": "data"
+   },
+   {
+    "text": "Naikkan i = i + 1",
+    "shape": "process"
+   },
+   {
+    "text": "Kembali ke pemeriksaan kondisi",
+    "shape": "process"
+   },
+   {
+    "text": "Tampilkan pesan: Perhitungan selesai",
+    "shape": "data"
+   },
+   {
+    "text": "Selesai",
+    "shape": "terminator"
+   }
+  ]
+ },
+ {
+  "kategori": "perulangan",
+  "kategoriJudul": "Perulangan",
+  "kategoriSubjudul": "Ulangi proses sampai kondisi terpenuhi",
+  "judul": "Menabung selama 7 hari",
+  "tingkat": "Hard",
+  "langkah": [
+   {
+    "text": "Mulai",
+    "shape": "terminator"
+   },
+   {
+    "text": "Input jumlah tabungan per hari",
+    "shape": "data"
+   },
+   {
+    "text": "Tetapkan hari = 1 dan total = 0",
+    "shape": "process"
+   },
+   {
+    "text": "Apakah hari ≤ 7?",
+    "shape": "decision"
+   },
+   {
+    "text": "Tambahkan tabungan ke total",
+    "shape": "process"
+   },
+   {
+    "text": "Tampilkan total sementara",
+    "shape": "data"
+   },
+   {
+    "text": "Naikkan hari = hari + 1",
+    "shape": "process"
+   },
+   {
+    "text": "Kembali ke pemeriksaan kondisi",
+    "shape": "process"
+   },
+   {
+    "text": "Hitung rata-rata = total / 7",
+    "shape": "process"
+   },
+   {
+    "text": "Tampilkan total dan rata-rata tabungan",
+    "shape": "data"
+   },
+   {
+    "text": "Selesai",
+    "shape": "terminator"
+   }
+  ]
+ },
+ {
+  "kategori": "array",
+  "kategoriJudul": "Array",
+  "kategoriSubjudul": "Mengolah kumpulan data dalam satu variabel",
+  "judul": "Menghitung total stok barang",
+  "tingkat": "Easy",
+  "langkah": [
+   {
+    "text": "Mulai",
+    "shape": "terminator"
+   },
+   {
+    "text": "Tetapkan i = 0 dan total = 0",
+    "shape": "process"
+   },
+   {
+    "text": "Apakah i < jumlah barang?",
+    "shape": "decision"
+   },
+   {
+    "text": "Tambahkan stok[i] ke total, lalu i = i + 1",
+    "shape": "process"
+   },
+   {
+    "text": "Tampilkan total stok",
+    "shape": "data"
+   },
+   {
+    "text": "Selesai",
+    "shape": "terminator"
+   }
+  ]
+ },
+ {
+  "kategori": "array",
+  "kategoriJudul": "Array",
+  "kategoriSubjudul": "Mengolah kumpulan data dalam satu variabel",
+  "judul": "Menghitung rata-rata nilai",
+  "tingkat": "Medium",
+  "langkah": [
+   {
+    "text": "Mulai",
+    "shape": "terminator"
+   },
+   {
+    "text": "Input array nilai",
+    "shape": "data"
+   },
+   {
+    "text": "Tetapkan i = 0 dan total = 0",
+    "shape": "process"
+   },
+   {
+    "text": "Apakah i < jumlah nilai?",
+    "shape": "decision"
+   },
+   {
+    "text": "Tambahkan nilai[i] ke total, lalu i = i + 1",
+    "shape": "process"
+   },
+   {
+    "text": "Hitung rata-rata = total / jumlah nilai",
+    "shape": "process"
+   },
+   {
+    "text": "Tampilkan rata-rata",
+    "shape": "data"
+   },
+   {
+    "text": "Selesai",
+    "shape": "terminator"
+   }
+  ]
+ },
+ {
+  "kategori": "array",
+  "kategoriJudul": "Array",
+  "kategoriSubjudul": "Mengolah kumpulan data dalam satu variabel",
+  "judul": "Mencari nilai terbesar beserta indeksnya",
+  "tingkat": "Hard",
+  "langkah": [
+   {
+    "text": "Mulai",
+    "shape": "terminator"
+   },
+   {
+    "text": "Input array angka",
+    "shape": "data"
+   },
+   {
+    "text": "Tetapkan terbesar = angka[0], indeks = 0, i = 1",
+    "shape": "process"
+   },
+   {
+    "text": "Apakah i < jumlah elemen?",
+    "shape": "decision"
+   },
+   {
+    "text": "Apakah angka[i] > terbesar?",
+    "shape": "decision"
+   },
+   {
+    "text": "Jika Ya, terbesar = angka[i] dan indeks = i",
+    "shape": "process"
+   },
+   {
+    "text": "Naikkan i = i + 1",
+    "shape": "process"
+   },
+   {
+    "text": "Kembali ke pemeriksaan kondisi",
+    "shape": "process"
+   },
+   {
+    "text": "Tampilkan nilai terbesar dan indeksnya",
+    "shape": "data"
+   },
+   {
+    "text": "Selesai",
+    "shape": "terminator"
+   }
+  ]
+ },
+ {
+  "kategori": "searching",
+  "kategoriJudul": "Searching",
+  "kategoriSubjudul": "Menemukan data tertentu dalam kumpulan data",
+  "judul": "Mencari nama peserta",
+  "tingkat": "Easy",
+  "langkah": [
+   {
+    "text": "Mulai",
+    "shape": "terminator"
+   },
+   {
+    "text": "Input daftar nama, target, dan tetapkan i = 0",
+    "shape": "data"
+   },
+   {
+    "text": "Apakah nama[i] = target?",
+    "shape": "decision"
+   },
+   {
+    "text": "Jika Ya, tampilkan Ditemukan pada indeks i",
+    "shape": "data"
+   },
+   {
+    "text": "Jika Tidak, naikkan i = i + 1 lalu ulangi pemeriksaan",
+    "shape": "process"
+   },
+   {
+    "text": "Selesai",
+    "shape": "terminator"
+   }
+  ]
+ },
+ {
+  "kategori": "searching",
+  "kategoriJudul": "Searching",
+  "kategoriSubjudul": "Menemukan data tertentu dalam kumpulan data",
+  "judul": "Mencari kode buku (Sequential Search)",
+  "tingkat": "Medium",
+  "langkah": [
+   {
+    "text": "Mulai",
+    "shape": "terminator"
+   },
+   {
+    "text": "Input daftar kode buku dan target",
+    "shape": "data"
+   },
+   {
+    "text": "Tetapkan i = 0",
+    "shape": "process"
+   },
+   {
+    "text": "Apakah i < jumlah buku?",
+    "shape": "decision"
+   },
+   {
+    "text": "Apakah kode[i] = target?",
+    "shape": "decision"
+   },
+   {
+    "text": "Jika Ya, tampilkan posisi buku",
+    "shape": "data"
+   },
+   {
+    "text": "Jika Tidak, naikkan i = i + 1 lalu ulangi",
+    "shape": "process"
+   },
+   {
+    "text": "Jika data habis, tampilkan Tidak ditemukan",
+    "shape": "data"
+   },
+   {
+    "text": "Selesai",
+    "shape": "terminator"
+   }
+  ]
+ },
+ {
+  "kategori": "searching",
+  "kategoriJudul": "Searching",
+  "kategoriSubjudul": "Menemukan data tertentu dalam kumpulan data",
+  "judul": "Mencari angka pada daftar terurut (Binary Search)",
+  "tingkat": "Hard",
+  "langkah": [
+   {
+    "text": "Mulai",
+    "shape": "terminator"
+   },
+   {
+    "text": "Input array terurut dan target",
+    "shape": "data"
+   },
+   {
+    "text": "Tetapkan kiri = 0 dan kanan = n - 1",
+    "shape": "process"
+   },
+   {
+    "text": "Apakah kiri ≤ kanan?",
+    "shape": "decision"
+   },
+   {
+    "text": "Hitung tengah = (kiri + kanan) / 2",
+    "shape": "process"
+   },
+   {
+    "text": "Apakah data[tengah] = target?",
+    "shape": "decision"
+   },
+   {
+    "text": "Jika Ya, tampilkan indeks tengah",
+    "shape": "data"
+   },
+   {
+    "text": "Jika Tidak, apakah data[tengah] < target?",
+    "shape": "decision"
+   },
+   {
+    "text": "Jika Ya, kiri = tengah + 1",
+    "shape": "process"
+   },
+   {
+    "text": "Jika Tidak, kanan = tengah - 1",
+    "shape": "process"
+   },
+   {
+    "text": "Jika kiri > kanan, tampilkan Tidak ditemukan",
+    "shape": "data"
+   },
+   {
+    "text": "Selesai",
+    "shape": "terminator"
+   }
+  ]
+ },
+ {
+  "kategori": "sorting",
+  "kategoriJudul": "Sorting",
+  "kategoriSubjudul": "Mengurutkan data sesuai aturan",
+  "judul": "Mengurutkan dua nomor antrean",
+  "tingkat": "Easy",
+  "langkah": [
+   {
+    "text": "Mulai",
+    "shape": "terminator"
+   },
+   {
+    "text": "Input nomor antrean",
+    "shape": "data"
+   },
+   {
+    "text": "Apakah nomor kiri > nomor kanan?",
+    "shape": "decision"
+   },
+   {
+    "text": "Jika Ya, tukar posisi kedua nomor",
+    "shape": "process"
+   },
+   {
+    "text": "Tampilkan nomor antrean",
+    "shape": "data"
+   },
+   {
+    "text": "Selesai",
+    "shape": "terminator"
+   }
+  ]
+ },
+ {
+  "kategori": "sorting",
+  "kategoriJudul": "Sorting",
+  "kategoriSubjudul": "Mengurutkan data sesuai aturan",
+  "judul": "Satu putaran Bubble Sort pada nilai siswa",
+  "tingkat": "Medium",
+  "langkah": [
+   {
+    "text": "Mulai",
+    "shape": "terminator"
+   },
+   {
+    "text": "Input daftar nilai",
+    "shape": "data"
+   },
+   {
+    "text": "Tetapkan i = 0",
+    "shape": "process"
+   },
+   {
+    "text": "Apakah i < jumlah nilai - 1?",
+    "shape": "decision"
+   },
+   {
+    "text": "Apakah nilai[i] > nilai[i + 1]?",
+    "shape": "decision"
+   },
+   {
+    "text": "Jika Ya, tukar nilai[i] dan nilai[i + 1]",
+    "shape": "process"
+   },
+   {
+    "text": "Naikkan i = i + 1, lalu bandingkan pasangan berikutnya",
+    "shape": "process"
+   },
+   {
+    "text": "Tampilkan nilai setelah satu putaran",
+    "shape": "data"
+   },
+   {
+    "text": "Selesai",
+    "shape": "terminator"
+   }
+  ]
+ },
+ {
+  "kategori": "sorting",
+  "kategoriJudul": "Sorting",
+  "kategoriSubjudul": "Mengurutkan data sesuai aturan",
+  "judul": "Mengurutkan nama secara alfabetis (Bubble Sort)",
+  "tingkat": "Hard",
+  "langkah": [
+   {
+    "text": "Mulai",
+    "shape": "terminator"
+   },
+   {
+    "text": "Input daftar nama",
+    "shape": "data"
+   },
+   {
+    "text": "Tetapkan i = 0 dan ada_tukar = false",
+    "shape": "process"
+   },
+   {
+    "text": "Apakah i < jumlah nama - 1?",
+    "shape": "decision"
+   },
+   {
+    "text": "Apakah nama[i] > nama[i + 1] secara alfabetis?",
+    "shape": "decision"
+   },
+   {
+    "text": "Jika Ya, tukar kedua nama dan ada_tukar = true",
+    "shape": "process"
+   },
+   {
+    "text": "Naikkan i = i + 1",
+    "shape": "process"
+   },
+   {
+    "text": "Apakah ada_tukar = true?",
+    "shape": "decision"
+   },
+   {
+    "text": "Jika Ya, ulangi dari i = 0 dan ada_tukar = false",
+    "shape": "process"
+   },
+   {
+    "text": "Jika Tidak, tampilkan daftar nama terurut",
+    "shape": "data"
+   },
+   {
+    "text": "Selesai",
+    "shape": "terminator"
+   }
+  ]
+ }
+]

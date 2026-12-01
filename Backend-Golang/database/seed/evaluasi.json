@@ -1,0 +1,167 @@
+[
+ {
+  "pertanyaan": "Apa yang dimaksud dengan algoritma?",
+  "opsi": [
+   "Urutan langkah logis untuk menyelesaikan masalah",
+   "Kumpulan perangkat keras",
+   "Bahasa pemrograman tertentu",
+   "Gambar tanpa urutan"
+  ],
+  "jawaban": 0,
+  "penjelasan": "Algoritma adalah rangkaian langkah yang logis, terurut, dan terbatas untuk menyelesaikan suatu masalah."
+ },
+ {
+  "pertanyaan": "Sifat algoritma yang berarti setiap langkah tidak menimbulkan makna ganda adalah ...",
+  "opsi": [
+   "Finiteness",
+   "Definiteness",
+   "Effectiveness",
+   "Randomness"
+  ],
+  "jawaban": 1,
+  "penjelasan": "Definiteness berarti setiap instruksi harus jelas dan tidak memiliki makna ganda."
+ },
+ {
+  "pertanyaan": "Struktur if-else digunakan untuk ...",
+  "opsi": [
+   "Mengulang instruksi",
+   "Menyimpan banyak data",
+   "Memilih tindakan berdasarkan kondisi benar atau salah",
+   "Mengurutkan data"
+  ],
+  "jawaban": 2,
+  "penjelasan": "If-else memilih tindakan berdasarkan hasil pemeriksaan kondisi benar atau salah."
+ },
+ {
+  "pertanyaan": "Perulangan do-while memiliki ciri ...",
+  "opsi": [
+   "Tidak pernah memeriksa kondisi",
+   "Instruksi dijalankan minimal satu kali",
+   "Hanya bisa berjalan dua kali",
+   "Tidak memiliki kondisi"
+  ],
+  "jawaban": 1,
+  "penjelasan": "Do-while memeriksa kondisi setelah instruksi dijalankan, sehingga proses berlangsung minimal satu kali."
+ },
+ {
+  "pertanyaan": "Pada array [4, 7, 2, 9], jumlah seluruh elemennya adalah ...",
+  "opsi": [
+   "18",
+   "20",
+   "22",
+   "24"
+  ],
+  "jawaban": 2,
+  "penjelasan": "Jumlah elemen array adalah 4 + 7 + 2 + 9 = 22."
+ },
+ {
+  "pertanyaan": "Teknik pencarian yang memeriksa elemen satu per satu disebut ...",
+  "opsi": [
+   "Binary Search",
+   "Sequential Search",
+   "Bubble Sort",
+   "Selection Sort"
+  ],
+  "jawaban": 1,
+  "penjelasan": "Sequential search memeriksa data satu per satu dari awal sampai data ditemukan atau daftar habis."
+ },
+ {
+  "pertanyaan": "Binary Search dapat digunakan dengan baik jika data dalam keadaan ...",
+  "opsi": [
+   "Terurut",
+   "Kosong",
+   "Acak tanpa aturan",
+   "Berulang semua"
+  ],
+  "jawaban": 0,
+  "penjelasan": "Binary search membagi ruang pencarian menjadi dua, sehingga membutuhkan data yang sudah terurut."
+ },
+ {
+  "pertanyaan": "Pengurutan dari nilai terkecil ke terbesar disebut ...",
+  "opsi": [
+   "Descending",
+   "Searching",
+   "Ascending",
+   "Iteration"
+  ],
+  "jawaban": 2,
+  "penjelasan": "Ascending berarti mengurutkan data dari nilai paling kecil ke paling besar."
+ },
+ {
+  "pertanyaan": "Simbol terminator pada flowchart umumnya berbentuk ...",
+  "opsi": [
+   "Belah ketupat",
+   "Oval",
+   "Jajar genjang",
+   "Persegi panjang"
+  ],
+  "jawaban": 1,
+  "penjelasan": "Terminator menandai awal atau akhir proses dan biasanya digambarkan dengan bentuk oval."
+ },
+ {
+  "pertanyaan": "Simbol decision digunakan untuk menunjukkan ...",
+  "opsi": [
+   "Awal dan akhir",
+   "Input data",
+   "Proses perhitungan",
+   "Keputusan berdasarkan kondisi"
+  ],
+  "jawaban": 3,
+  "penjelasan": "Decision adalah simbol belah ketupat untuk percabangan berdasarkan kondisi."
+ },
+ {
+  "pertanyaan": "Simbol input/output pada flowchart berbentuk ...",
+  "opsi": [
+   "Oval",
+   "Jajar genjang",
+   "Belah ketupat",
+   "Persegi panjang"
+  ],
+  "jawaban": 1,
+  "penjelasan": "Input/output menggunakan simbol jajar genjang pada flowchart."
+ },
+ {
+  "pertanyaan": "Simbol process digunakan untuk ...",
+  "opsi": [
+   "Menunjukkan perhitungan atau instruksi",
+   "Menandai awal program",
+   "Menentukan pilihan",
+   "Menghubungkan halaman"
+  ],
+  "jawaban": 0,
+  "penjelasan": "Process menggunakan persegi panjang untuk menunjukkan instruksi atau perhitungan."
+ },
+ {
+  "pertanyaan": "Pada flowchart perulangan, panah yang kembali ke kondisi menunjukkan ...",
+  "opsi": [
+   "Akhir program",
+   "Pengulangan proses",
+   "Input data",
+   "Kesalahan"
+  ],
+  "jawaban": 1,
+  "penjelasan": "Panah yang kembali ke kondisi menandakan alur pengulangan."
+ },
+ {
+  "pertanyaan": "Struktur data yang menyimpan beberapa elemen dengan satu nama variabel disebut ...",
+  "opsi": [
+   "Percabangan",
+   "Array",
+   "Flowline",
+   "Terminator"
+  ],
+  "jawaban": 1,
+  "penjelasan": "Array menyimpan beberapa elemen dengan tipe data sejenis menggunakan satu nama variabel dan indeks."
+ },
+ {
+  "pertanyaan": "Metode sorting yang memilih pivot untuk membagi data adalah ...",
+  "opsi": [
+   "Bubble Sort",
+   "Selection Sort",
+   "Insertion Sort",
+   "Quick Sort"
+  ],
+  "jawaban": 3,
+  "penjelasan": "Quick Sort menggunakan pivot untuk membagi data menjadi bagian yang lebih kecil dan lebih besar."
+ }
+]
